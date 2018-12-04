@@ -1,6 +1,7 @@
 ## Prerequisites
 - A Mac running 10.12 or later
-- AWS Access and Secret key for the IAM user MunkiAdmin (created by [munkimagic-in-aws](https://github.com/munkimagic-in-aws))- [aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/cli-install-macos.html)
+- AWS Access and Secret key for the IAM user MunkiAdmin (created by [munkimagic-in-aws](https://github.com/munkimagic-in-aws))
+- [aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/cli-install-macos.html)
 - [munkitools](https://github.com/munki/munki/releases)
 - [MunkiAdmin](https://github.com/hjuutilainen/munkiadmin/releases)
 
