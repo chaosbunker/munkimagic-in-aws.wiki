@@ -14,7 +14,7 @@ Enter passphrase (empty for no passphrase): ThisIsMyStrongPassphrase
 Enter same passphrase again: ThisIsMyStrongPassphrase
 ```
 
-If you want to use a hardware authentication device (e.g. Yubikey), please refer to this section of [DrDuh's YubiKey-Guide](https://github.com/drduh/YubiKey-Guide#optional-save-public-key-for-identity-file-configuration).
+If you want to use a hardware authentication device (e.g. Yubikey), please refer to [this section of DrDuh's YubiKey-Guide](https://github.com/drduh/YubiKey-Guide#optional-save-public-key-for-identity-file-configuration).
 
 #### Add AWS profile
 `aws configure --profile munkiadmin`
