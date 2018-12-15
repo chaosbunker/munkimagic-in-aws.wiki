@@ -16,6 +16,8 @@ Enter same passphrase again: ThisIsMyStrongPassphrase
 
 If you want to use a hardware authentication device (e.g. Yubikey), please refer to [this section of DrDuh's YubiKey-Guide](https://github.com/drduh/YubiKey-Guide#optional-save-public-key-for-identity-file-configuration).
 
+Give the public key to someone with Administrator Access to the AWS account and receive your SSH key ID in return.
+
 #### Add AWS profile
 `aws configure --profile munkiadmin`
 
