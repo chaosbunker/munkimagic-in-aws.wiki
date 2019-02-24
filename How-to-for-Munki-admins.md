@@ -28,16 +28,13 @@ Enter your Access and Secret Key for IAM User 'MunkiAdmin'
 ~$: make help
 
 > Help
+  make configure  →  Configure munkimagic-MunkiAdmin
+  make setup      →  Clone Munki git repository into ↴
+                     /path/to/munkimagic-MunkiAdmin/munkimagic-production/
+  make commit     →  Commit changes made to the munki repository
+  make update     →  Push changes to Munki bucket
+  make reset      →  Reset configuration
 
-  make env     →  Set environment
-
-  make setup   →  Clone munki git repository into
-
-                  /Users/drodewyk/Documents/Munki-2.0/munki-admin/munkimagic-prod/
-
-  make update  →  Push changes to Munki bucket
-
-  make reset   →  Reset environment
 ```
 
 #### Set up Munki repository
