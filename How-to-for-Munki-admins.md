@@ -46,9 +46,9 @@ The entire process can be seen [here](https://asciinema.org/a/214827)
 	git clone https://github.com/chaosbunker/munkimagic-MunkiAdmin && cd munkimagic-MunkiAdmin
 	```
 
-2. Set environment
+2. Configure munkimagic-MunkiAdmin
 	```
-    ~$: make env
+    ~$: make configure
 	```
 	The following variables will be set:
 	- aws_profile (e.g. munkiadmin)
